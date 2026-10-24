@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- For real users without the Chrome flag, paste your WebMCP origin trial token here:
+    <meta http-equiv="origin-trial" content="YOUR_TOKEN"> -->
+    <title>DevFest Planner · WebMCP demo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=JetBrains+Mono:wght@400;600&display=swap"
+    />
+    <style>
+      /* WebMCP declarative API: the browser applies these while an agent fills a form tool. */
+      form:tool-form-active { outline: 2px dashed #6cb6ff; outline-offset: 4px; }
+      button:tool-submit-active { outline: 2px dashed #ff8a3d; outline-offset: 2px; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
