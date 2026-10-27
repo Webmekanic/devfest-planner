@@ -94,3 +94,6 @@ There is deliberately no `cancel_all` or `refund_all`.
 - The venue in `src/config.js` is last year’s. Check it.
 
 https://docs.google.com/presentation/d/1XN8y8x_Pbe30gqSIf0_vs0C1zNdJEwjib8DN9Hn467k/edit?usp=sharing
+
+
+https://docs.google.com/presentation/d/10787J19TBzSX0kYCnRc3HKVbM_fKlQAXZnogE-BcscI/edit?slide=id.p1#slide=id.p1
