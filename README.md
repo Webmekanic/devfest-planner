@@ -1,6 +1,6 @@
 # DevFest Planner · WebMCP demo
 
-The live demo for **“From Clicks to Tool Calls: Building Agent-Ready Web Applications with WebMCP”** (DevFest Ahlen 2026).
+The live demo for **“From Clicks to Tool Calls: Building Agent-Ready Web Applications with WebMCP”**.
 
 A one-page event site (tickets, agenda, workshops, account) built in React. People can click through it, and it also exposes **WebMCP tools**, so an AI agent can buy a ticket and book a workshop seat. Both paths go through the same server checks and the same confirmation dialogs.
 
@@ -92,8 +92,3 @@ There is deliberately no `cancel_all` or `refund_all`.
 - The inspector extension states it doesn’t implement production-level security boundaries. Only use it on your own demo site.
 - `<StrictMode>` is off on purpose: its double-mount would register every tool twice in dev.
 - The venue in `src/config.js` is last year’s. Check it.
-
-https://docs.google.com/presentation/d/1XN8y8x_Pbe30gqSIf0_vs0C1zNdJEwjib8DN9Hn467k/edit?usp=sharing
-
-
-https://docs.google.com/presentation/d/10787J19TBzSX0kYCnRc3HKVbM_fKlQAXZnogE-BcscI/edit?slide=id.p1#slide=id.p1
