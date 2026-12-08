@@ -1,10 +1,10 @@
-# DevFest Planner · WebMCP demo
+# Toolcall Conf Planner · WebMCP demo
 
 The live demo for **“From Clicks to Tool Calls: Building Agent-Ready Web Applications with WebMCP”**.
 
 A one-page event site (tickets, agenda, workshops, account) built in React. People can click through it, and it also exposes **WebMCP tools**, so an AI agent can buy a ticket and book a workshop seat. Both paths go through the same server checks and the same confirmation dialogs.
 
-> Demo only: fictional sessions and speakers, a fake in-browser backend, simulated payments. Not the official DevFest Ahlen site.
+> Demo only: fictional sessions and speakers, a fake in-browser backend, simulated payments. The event, Toolcall Conf 2026, is fictional.
 
 ## Setup (do this the day before)
 
@@ -77,7 +77,7 @@ There is deliberately no `cancel_all` or `refund_all`.
 
 | File | What it shows |
 | --- | --- |
-| `src/tools/useDevFestTools.js` | **All imperative tools.** Show this on stage. |
+| `src/tools/useConferenceTools.js` | **All imperative tools.** Show this on stage. |
 | `src/components/TicketsSection.jsx` | The checkout `<form>`: declarative `toolname`, `agentInvoked`, `respondWith()`. |
 | `src/components/SearchForm.jsx` | Declarative search form with `toolautosubmit`. |
 | `src/App.jsx` | One `checkout()` path shared by the Pay button, the form tool and `buy_ticket`. |

@@ -1,8 +1,8 @@
 {
-  "name": "devfest-planner-webmcp",
+  "name": "toolcall-conf-planner-webmcp",
   "private": true,
   "version": "1.0.0",
-  "description": "DevFest Ahlen 2026 demo: a React conference planner that exposes WebMCP tools to AI agents.",
+  "description": "Toolcall Conf 2026 demo: a React conference planner that exposes WebMCP tools to AI agents.",
   "type": "module",
   "scripts": {
     "dev": "vite",
