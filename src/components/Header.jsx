@@ -8,7 +8,7 @@ export function Header({ user, mode, onMode, xray, onXray }) {
       <a className="brand" href="#top">
         <span className="logo" aria-hidden="true">{'{ }'}</span>
         <span>
-          <strong>DevFest Ahlen</strong>
+          <strong>Toolcall Conf</strong>
           <small>2026 · Planner</small>
         </span>
       </a>

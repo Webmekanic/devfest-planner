@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────────────────────
-//  The WebMCP tools of the DevFest Ahlen demo site. This is the file to show on stage.
+//  The WebMCP tools of the Toolcall Conf demo site. This is the file to show on stage.
 //
 //  Tool                 Risk                 Registered when
 //  get_event_info       read-only            always
@@ -26,7 +26,7 @@ const DATE_HELP = EVENT.days
 const SESSION_ID = { type: 'string', description: 'Session id from search_sessions, e.g. "ws-14".' };
 const TICKET_HELP = EVENT.days.map((d) => `day-${d.n} = ${dateLabel(d.date)}${relativeDay(d.date) ? ` (${relativeDay(d.date)})` : ''}`).join('; ');
 
-export function useDevFestTools({ user, mode, ui, requestConfirm }) {
+export function useConferenceTools({ user, mode, ui, requestConfirm }) {
   const signedIn = Boolean(user);
 
   // 1 ─ Facts the agent needs first: dates, which day is today, ticket types.

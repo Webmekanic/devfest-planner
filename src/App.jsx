@@ -4,7 +4,7 @@ import { DEMO_WALLET, formatMoney } from './config.js';
 import { ticketTitle } from './data/tickets.js';
 import { useConfirm } from './ui/ConfirmProvider.jsx';
 import { useAgentLog } from './webmcp/AgentLog.jsx';
-import { useDevFestTools } from './tools/useDevFestTools.js';
+import { useConferenceTools } from './tools/useConferenceTools.js';
 import { Header } from './components/Header.jsx';
 import { Hero } from './components/Hero.jsx';
 import { TicketsSection } from './components/TicketsSection.jsx';
@@ -103,7 +103,7 @@ export default function App() {
   useEffect(() => { search(EMPTY); }, [search]);
 
   const ui = useMemo(() => ({ search, openSession, checkout, flash }), [search, openSession, checkout, flash]);
-  useDevFestTools({ user: state.user, mode, ui, requestConfirm });
+  useConferenceTools({ user: state.user, mode, ui, requestConfirm });
 
   function resetDemo() {
     api.reset();
@@ -121,7 +121,7 @@ export default function App() {
   return (
     <div className={`app ${xray ? 'with-xray' : ''}`}>
       <p className="demo-banner">
-        Demo site for the talk “From Clicks to Tool Calls”. Not the official DevFest Ahlen website. Payments are simulated.
+        Demo site for the talk “From Clicks to Tool Calls”. Toolcall Conf is a fictional event. Payments are simulated.
       </p>
       <Header user={state.user} mode={mode} onMode={setMode} xray={xray} onXray={() => setXray((x) => !x)} />
       <div className="page">
@@ -149,7 +149,7 @@ export default function App() {
           />
           <AccountSection state={state} glow={glow} onOpen={(id) => openSession(id)} />
           <footer className="footer">
-            DevFest Planner · a WebMCP demo for DevFest Ahlen 2026 · fictional sessions and speakers
+            Toolcall Conf Planner · a WebMCP demo for Toolcall Conf 2026 (fictional event) · fictional sessions and speakers
           </footer>
         </main>
         {xray && <DevPanel audit={state.audit} user={state.user} mode={mode} onReset={resetDemo} />}

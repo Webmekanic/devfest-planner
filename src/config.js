@@ -18,9 +18,9 @@ const start = requested && /^\d{4}-\d{2}-\d{2}$/.test(requested) ? requested : i
 const today = isoDate(new Date());
 
 export const EVENT = {
-  name: 'DevFest Ahlen 2026',
-  city: 'Ahlen',
-  venue: 'Schuhfabrik Ahlen, Königstraße 7', // check the venue for this year
+  name: 'Toolcall Conf 2026',
+  city: 'Riverton',
+  venue: 'Riverton Exhibition Hall, 12 Canal Street', // fictional venue
   today,
   days: [1, 2].map((n) => ({ n, date: addDays(start, n - 1) })),
 };
